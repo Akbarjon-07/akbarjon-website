@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Akbarjon Khujamkulov</title>
+
+    <style>
+        body {
+            background: #111;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+            margin: 0;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: #222;
+            padding: 20px 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #007bff;
+        }
+
+        .page {
+            display: none;
+            padding-top: 120px;
+            min-height: 100vh;
+        }
+
+        .active {
+            display: block;
+        }
+
+        h1 {
+            font-size: 45px;
+        }
+
+        h2 {
+            font-size: 35px;
+            margin-bottom: 30px;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        .info {
+            max-width: 600px;
+            margin: auto;
+            text-align: left;
+            background: #222;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(255,255,255,0.15);
+        }
+
+        .info p {
+            margin: 12px 0;
+        }
+
+        img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 50%;
+            box-shadow: 0 0 25px rgba(255,255,255,0.4);
+            display: block;
+            margin: 20px auto 30px;
+        }
+
+        button {
+            background: hsl(66, 91%, 53%);
+            color: white;
+            padding: 15px 35px;
+            font-size: 20px;
+            font-weight: bold;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        a.social {
+            color: #4da6ff;
+            text-decoration: none;
+        }
+        @media (max-width: 600px) {
+
+    nav {
+        padding: 15px 0;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 14px;
+    }
+
+    .page {
+        padding: 100px 15px 30px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    img {
+        width: 220px;
+        height: 220px;
+    }
+
+    button {
+        padding: 12px 25px;
+        font-size: 18px;
+    }
+
+    .info {
+        padding: 18px;
+    }
+}
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#" onclick="showPage('home')">Bosh sahifa</a>
+    <a href="#" onclick="showPage('about')">Men haqimda</a>
+    <a href="#" onclick="showPage('contact')">Aloqa</a>
+</nav>
+
+
+<!-- BOSH SAHIFA -->
+<div id="home" class="page active">
+
+    <h1>Assalomu alaykum! 👋</h1>
+
+    <p>Bu mening birinchi saytim.</p>
+
+    <img src="rasm.jpg" alt="Mening rasmim">
+
+    <button onclick="salomBer()">Bosish</button>
+
+</div>
+
+
+<!-- MEN HAQIMDA -->
+<div id="about" class="page">
+
+    <h2>MEN HAQIDA 👤</h2>
+
+    <div class="info">
+
+        <p><b>Name:</b> Akbarjon</p>
+
+        <p><b>Family:</b> Khujamkulov</p>
+
+        <p><b>Tug‘ilgan sana:</b> 10.14.2007</p>
+
+        <p><b>Country:</b> Uzbekistan</p>
+
+        <p><b>Region:</b> Farg‘ona</p>
+
+        <p><b>Hobby:</b> Football </p>
+
+        <p><b>Favorite:</b> Real Madrid 🤍, CR7 </p>
+
+        <p><b>Language:</b> English, Uzbek</p>
+
+        <p><b>Kasb:</b> IT 💻</p>
+
+        <p><b>Soha:</b> Axborot tizimlari va texnologiyalari</p>
+
+    </div>
+
+</div>
+
+
+<!-- ALOQA -->
+<div id="contact" class="page">
+
+    <h2>ALOQA 📞</h2>
+
+    <div class="info">
+
+        <p>
+    <b>Telefon:</b>
+    <a class="social" href="tel:+998978831213">
+        +998 97 883 12 13
+    </a>
+</p>
+
+        <p>
+            <b>E-mail:</b>
+            <a class="social" href="mailto:xujamqulovakbarjon40770@gmail.com">
+                xujamqulovakbarjon40770@gmail.com
+            </a>
+        </p>
+
+        <p><b>Instagram:</b></p>
+
+        <p>
+            1)
+            <a class="social" href="https://instagram.com/akbarjon_40770">
+                @akbarjon_40770
+            </a>
+        </p>
+
+        <p>
+            2)
+            <a class="social" href="https://instagram.com/uzb_40_770">
+                @uzb_40_770
+            </a>
+        </p>
+
+        <p>
+            <b>Telegram:</b>
+            <a class="social" href="https://t.me/uz_2212">
+                @uz_2212
+            </a>
+        </p>
+        <p><b>Sayt yaratilgan:</b> 20.08.2026</p>
+<p><b>Versiya:</b> 1.0</p>
+<p><b>Muallif:</b> Akbarjon Khujamkulov</p>
+
+    </div>
+
+</div>
+
+
+<script>
+
+function showPage(pageName) {
+    document.querySelectorAll(".page").forEach(function(page) {
+        page.classList.remove("active");
+    });
+
+    document.getElementById(pageName).classList.add("active");
+}
+
+
+function salomBer() {
+
+    alert("Salom! Saytimga xush kelibsiz! 🚀");
+
+}
+
+</script>
+
+</body>
+</html>
