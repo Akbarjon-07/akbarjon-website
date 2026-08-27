@@ -1,7 +1,9 @@
 <!DOCTYPE html>
-<html lang="uz">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Akbarjon Khujamkulov</title>
 
     <style>
@@ -9,7 +11,7 @@
             background: #111;
             color: white;
             text-align: center;
-            font-family: Arial;
+            font-family: Arial, sans-serif;
             margin: 0;
         }
 
@@ -37,8 +39,9 @@
 
         .page {
             display: none;
-            padding-top: 120px;
+            padding: 120px 20px 40px;
             min-height: 100vh;
+            box-sizing: border-box;
         }
 
         .active {
@@ -69,21 +72,11 @@
         }
 
         .info p {
-            margin: 12px 0;
-        }
-
-        img {
-            width: 300px;
-            height: 300px;
-            object-fit: cover;
-            border-radius: 50%;
-            box-shadow: 0 0 25px rgba(255,255,255,0.4);
-            display: block;
-            margin: 20px auto 30px;
+            margin: 15px 0;
         }
 
         button {
-            background: hsl(66, 91%, 53%);
+            background: #007bff;
             color: white;
             padding: 15px 35px;
             font-size: 20px;
@@ -97,81 +90,115 @@
             background: #0056b3;
         }
 
-        a.social {
+        .social {
             color: #4da6ff;
             text-decoration: none;
         }
+
+        .social:hover {
+            text-decoration: underline;
+        }
+
+        .back {
+            margin-top: 30px;
+            background: #333;
+        }
+
+        .back:hover {
+            background: #555;
+        }
+
         @media (max-width: 600px) {
 
-    nav {
-        padding: 15px 0;
-    }
+            nav {
+                padding: 15px 0;
+            }
 
-    nav a {
-        margin: 0 7px;
-        font-size: 14px;
-    }
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
 
-    .page {
-        padding: 100px 15px 30px;
-    }
+            .page {
+                padding: 100px 15px 30px;
+            }
 
-    h1 {
-        font-size: 32px;
-    }
+            h1 {
+                font-size: 32px;
+            }
 
-    h2 {
-        font-size: 28px;
-    }
+            h2 {
+                font-size: 28px;
+            }
 
-    p {
-        font-size: 18px;
-    }
+            p {
+                font-size: 18px;
+            }
 
-    img {
-        width: 220px;
-        height: 220px;
-    }
+            button {
+                padding: 12px 25px;
+                font-size: 18px;
+            }
 
-    button {
-        padding: 12px 25px;
-        font-size: 18px;
-    }
-
-    .info {
-        padding: 18px;
-    }
-}
+            .info {
+                padding: 18px;
+            }
+        }
     </style>
 </head>
 
 <body>
 
+<!-- NAVIGATION -->
 <nav>
-    <a href="#" onclick="showPage('home')">Bosh sahifa</a>
-    <a href="#" onclick="showPage('about')">Men haqimda</a>
-    <a href="#" onclick="showPage('contact')">Aloqa</a>
+    <a href="#" onclick="showPage('home'); return false;">
+        🏠 Home
+    </a>
 </nav>
 
 
-<!-- BOSH SAHIFA -->
+<!-- HOME -->
 <div id="home" class="page active">
 
-    <h1>Assalomu alaykum! 👋</h1>
+    <h1>Welcome! 👋</h1>
 
-    <p>Bu mening birinchi saytim.</p>
+    <p>This is my personal website.</p>
 
-    <img src="rasm.jpg" alt="Mening rasmim">
-
-    <button onclick="salomBer()">Bosish</button>
+    <button onclick="showPage('menu')">
+        Start
+    </button>
 
 </div>
 
 
-<!-- MEN HAQIMDA -->
+<!-- MENU -->
+<div id="menu" class="page">
+
+    <h2>Menu</h2>
+
+    <button onclick="showPage('about')">
+        👤 About Me
+    </button>
+
+    <br><br>
+
+    <button onclick="showPage('contact')">
+        📞 Contact
+    </button>
+
+    <br><br>
+
+    <button class="back" onclick="showPage('home')">
+        ← Home
+    </button>
+
+</div>
+
+
+<!-- ABOUT ME -->
 <div id="about" class="page">
 
-    <h2>MEN HAQIDA 👤</h2>
+    <h2>ABOUT ME 👤</h2>
 
     <div class="info">
 
@@ -179,75 +206,111 @@
 
         <p><b>Family:</b> Khujamkulov</p>
 
-        <p><b>Tug‘ilgan sana:</b> 10.14.2007</p>
+        <p><b>Birth Year:</b> 2007</p>
 
         <p><b>Country:</b> Uzbekistan</p>
 
-        <p><b>Region:</b> Farg‘ona</p>
+        <p><b>Region:</b> Fergana</p>
 
-        <p><b>Hobby:</b> Football </p>
+        <p><b>Hobby:</b> Football ⚽️</p>
 
-        <p><b>Favorite:</b> Real Madrid 🤍, CR7 </p>
+        <p><b>Favorite Car:</b> BMW 🏁</p>
 
-        <p><b>Language:</b> English, Uzbek</p>
+        <p><b>Favorite:</b> Real Madrid 🤍, CR7</p>
 
-        <p><b>Kasb:</b> IT 💻</p>
+        <p><b>Languages:</b> English, Uzbek</p>
 
-        <p><b>Soha:</b> Axborot tizimlari va texnologiyalari</p>
+        <p><b>Field:</b> Information Systems and Technologies 💻</p>
+        <p>
+            <b>Football Pulse Bot:</b>
+            <a
+                class="social"
+                href="https://t.me/Football_PulseBot"
+                target="_blank"
+                rel="noopener noreferrer">
+                Open Bot ⚽️
+            </a>
+        </p>
 
     </div>
+
+    <br>
+
+    <button class="back" onclick="showPage('menu')">
+        ← Back
+    </button>
 
 </div>
 
 
-<!-- ALOQA -->
+<!-- CONTACT -->
 <div id="contact" class="page">
 
-    <h2>ALOQA 📞</h2>
+    <h2>CONTACT 📞</h2>
 
     <div class="info">
-
-        <p>
-    <b>Telefon:</b>
-    <a class="social" href="tel:+998978831213">
-        +998 97 883 12 13
-    </a>
-</p>
-
-        <p>
-            <b>E-mail:</b>
-            <a class="social" href="mailto:xujamqulovakbarjon40770@gmail.com">
-                xujamqulovakbarjon40770@gmail.com
-            </a>
-        </p>
 
         <p><b>Instagram:</b></p>
 
         <p>
             1)
-            <a class="social" href="https://instagram.com/akbarjon_40770">
+            <a
+                class="social"
+                href="https://instagram.com/akbarjon_40770"
+                target="_blank"
+                rel="noopener noreferrer">
                 @akbarjon_40770
             </a>
         </p>
 
         <p>
             2)
-            <a class="social" href="https://instagram.com/uzb_40_770">
+            <a
+                class="social"
+                href="https://instagram.com/uzb_40_770"
+                target="_blank"
+                rel="noopener noreferrer">
                 @uzb_40_770
             </a>
         </p>
 
         <p>
             <b>Telegram:</b>
-            <a class="social" href="https://t.me/uz_2212">
+            <a
+                class="social"
+                href="https://t.me/uz_2212"
+                target="_blank"
+                rel="noopener noreferrer">
                 @uz_2212
             </a>
         </p>
-        <p><b>Sayt yaratilgan:</b> 20.08.2026</p>
-<p><b>Versiya:</b> 1.0</p>
-<p><b>Muallif:</b> Akbarjon Khujamkulov</p>
 
+        <p>
+            <b>Website Created:</b> 20.08.2026
+        </p>
+
+        <p>
+            <b>Version:</b> 1.0
+        </p>
+
+        <p>
+            <b>Author:</b> Akbarjon Khujamkulov
+        </p>
+
+        <p>
+    <b>Email:</b>
+    <a class="social" href="mailto:akbarjoncoder07@gmail.com">
+        akbarjoncoder07@gmail.com
+    </a>
+</p>
+        
     </div>
+
+    <br>
+
+    <button class="back" onclick="showPage('menu')">
+        ← Back
+    </button>
 
 </div>
 
@@ -255,18 +318,17 @@
 <script>
 
 function showPage(pageName) {
+
     document.querySelectorAll(".page").forEach(function(page) {
         page.classList.remove("active");
     });
 
     document.getElementById(pageName).classList.add("active");
-}
 
-
-function salomBer() {
-
-    alert("Salom! Saytimga xush kelibsiz! 🚀");
-
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
 }
 
 </script>
