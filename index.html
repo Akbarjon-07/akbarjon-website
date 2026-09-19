@@ -1,348 +1,323 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Akbarjon Khujamkulov | Personal Website</title>
 
-    <title>Akbarjon Khujamkulov</title>
+<meta name="description"
+    content="Official personal website of Akbarjon Khujamkulov. Also known as Khujamkulov Akbarjon and Xo'jamqulov Akbarjon. Information Systems and Technologies student from Uzbekistan.">
 
-    <meta name="description"
-        content="Akbarjon Khujamkulov, also known as Khujamkulov Akbarjon and Xo'jamqulov Akbarjon. Personal website of Akbarjon, an Information Systems and Technologies student from Uzbekistan.">
+<meta name="author" content="Akbarjon Khujamkulov">
 
-    <meta name="author" content="Akbarjon Khujamkulov">
+<meta name="keywords"
+    content="Akbarjon Khujamkulov, Khujamkulov Akbarjon, Xo'jamqulov Akbarjon, Akbarjon, Uzbekistan, Fergana, Information Systems and Technologies">
 
-    <meta name="keywords"
-        content="Akbarjon Khujamkulov, Khujamkulov Akbarjon, Xo'jamqulov Akbarjon, Akbarjon, Akbarjon Uzbekistan, Akbarjon Khujamkulov Uzbekistan">
+<meta name="robots" content="index, follow">
 
-    <style>
-        body {
-            background: #111;
-            color: white;
-            text-align: center;
-            font-family: Arial, sans-serif;
-            margin: 0;
-        }
+<link rel="canonical"
+    href="https://akbarjon-07.github.io/akbarjon-website/">
+
+<style>
+    body {
+        background: #111;
+        color: white;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        margin: 0;
+    }
+
+    nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background: #222;
+        padding: 20px 0;
+        z-index: 1000;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 20px;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #007bff;
+    }
+
+    .page {
+        display: none;
+        padding: 120px 20px 40px;
+        min-height: 100vh;
+        box-sizing: border-box;
+    }
+
+    .active {
+        display: block;
+    }
+
+    h1 {
+        font-size: 45px;
+    }
+
+    h2 {
+        font-size: 35px;
+        margin-bottom: 30px;
+    }
+
+    p {
+        font-size: 20px;
+    }
+
+    .info {
+        max-width: 600px;
+        margin: auto;
+        text-align: left;
+        background: #222;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(255,255,255,0.15);
+    }
+
+    .info p {
+        margin: 15px 0;
+    }
+
+    button {
+        background: #007bff;
+        color: white;
+        padding: 15px 35px;
+        font-size: 20px;
+        font-weight: bold;
+        border: none;
+        border-radius: 12px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #0056b3;
+    }
+
+    .social {
+        color: #4da6ff;
+        text-decoration: none;
+    }
+
+    .social:hover {
+        text-decoration: underline;
+    }
+
+    .back {
+        margin-top: 30px;
+        background: #333;
+    }
+
+    .back:hover {
+        background: #555;
+    }
+
+    /* Google can read these name variants,
+       but visitors do not see them. */
+    .seo-name-variants {
+        position: absolute;
+        left: -9999px;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+    }
+
+    @media (max-width: 600px) {
 
         nav {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            background: #222;
-            padding: 20px 0;
-            z-index: 1000;
+            padding: 15px 0;
         }
 
         nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 20px;
-            font-size: 18px;
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            color: #007bff;
+            margin: 0 7px;
+            font-size: 14px;
         }
 
         .page {
-            display: none;
-            padding: 120px 20px 40px;
-            min-height: 100vh;
-            box-sizing: border-box;
-        }
-
-        .active {
-            display: block;
+            padding: 100px 15px 30px;
         }
 
         h1 {
-            font-size: 45px;
+            font-size: 32px;
         }
 
         h2 {
-            font-size: 35px;
-            margin-bottom: 30px;
+            font-size: 28px;
         }
 
         p {
-            font-size: 20px;
-        }
-
-        .info {
-            max-width: 600px;
-            margin: auto;
-            text-align: left;
-            background: #222;
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 0 20px rgba(255,255,255,0.15);
-        }
-
-        .info p {
-            margin: 15px 0;
+            font-size: 18px;
         }
 
         button {
-            background: #007bff;
-            color: white;
-            padding: 15px 35px;
-            font-size: 20px;
-            font-weight: bold;
-            border: none;
-            border-radius: 12px;
-            cursor: pointer;
+            padding: 12px 25px;
+            font-size: 18px;
         }
 
-        button:hover {
-            background: #0056b3;
+        .info {
+            padding: 18px;
         }
+    }
+</style>
 
-        .social {
-            color: #4da6ff;
-            text-decoration: none;
-        }
-
-        .social:hover {
-            text-decoration: underline;
-        }
-
-        .back {
-            margin-top: 30px;
-            background: #333;
-        }
-
-        .back:hover {
-            background: #555;
-        }
-
-        @media (max-width: 600px) {
-
-            nav {
-                padding: 15px 0;
-            }
-
-            nav a {
-                margin: 0 7px;
-                font-size: 14px;
-            }
-
-            .page {
-                padding: 100px 15px 30px;
-            }
-
-            h1 {
-                font-size: 32px;
-            }
-
-            h2 {
-                font-size: 28px;
-            }
-
-            p {
-                font-size: 18px;
-            }
-
-            button {
-                padding: 12px 25px;
-                font-size: 18px;
-            }
-
-            .info {
-                padding: 18px;
-            }
-        }
-    </style>
-</head>
-
-<body>
-
-<!-- NAVIGATION -->
-<nav>
+</head><body><!-- SEO NAME VARIANTS --><div class="seo-name-variants">
+    Akbarjon Khujamkulov
+    Khujamkulov Akbarjon
+    Xo'jamqulov Akbarjon
+</div><!-- NAVIGATION --><nav>
     <a href="#" onclick="showPage('home'); return false;">
         🏠 Home
     </a>
-</nav>
+</nav><!-- HOME --><div id="home" class="page active"><h1>Akbarjon Khujamkulov 👋</h1>
 
+<p>This is my personal website.</p>
 
-<!-- HOME -->
-<div id="home" class="page active">
+<button onclick="showPage('menu')">
+    Start
+</button>
 
-    <h1>Akbarjon Khujamkulov 👋</h1>
+</div><!-- MENU --><div id="menu" class="page"><h2>Menu</h2>
 
-    <p>This is my personal website.</p>
+<button onclick="showPage('about')">
+    👤 About Me
+</button>
 
-    <button onclick="showPage('menu')">
-        Start
-    </button>
+<br><br>
 
-</div>
+<button onclick="showPage('contact')">
+    📞 Contact
+</button>
 
+<br><br>
 
-<!-- MENU -->
-<div id="menu" class="page">
+<button class="back" onclick="showPage('home')">
+    ← Home
+</button>
 
-    <h2>Menu</h2>
+</div><!-- ABOUT ME --><div id="about" class="page"><h2>ABOUT ME 👤</h2>
 
-    <button onclick="showPage('about')">
-        👤 About Me
-    </button>
+<div class="info">
 
-    <br><br>
+    <p><b>Full Name:</b> Akbarjon Khujamkulov</p>
+    <p><b>Birth Year:</b> 2007</p>
 
-    <button onclick="showPage('contact')">
-        📞 Contact
-    </button>
+    <p><b>Country:</b> Uzbekistan</p>
 
-    <br><br>
+    <p><b>Region:</b> Fergana</p>
 
-    <button class="back" onclick="showPage('home')">
-        ← Home
-    </button>
+    <p><b>Hobby:</b> Football ⚽️</p>
 
-</div>
+    <p><b>Favorite Car:</b> BMW 🏁</p>
 
+    <p><b>Favorite:</b> Real Madrid 🤍, CR7</p>
 
-<!-- ABOUT ME -->
-<div id="about" class="page">
+    <p><b>Languages:</b> English, Uzbek</p>
 
-    <h2>ABOUT ME 👤</h2>
-    <div class="info">
+    <p>
+        <b>Field:</b>
+        Information Systems and Technologies 💻
+    </p>
 
-        <p><b>Full Name:</b> Akbarjon Khujamkulov</p>
-
-        <p><b>Name:</b> Akbarjon</p>
-
-        <p><b>Family:</b> Khujamkulov</p>
-
-        <p><b>Also Known As:</b> Khujamkulov Akbarjon</p>
-
-        <p><b>Uzbek Name:</b> Xo'jamqulov Akbarjon</p>
-
-        <p><b>Birth Year:</b> 2007</p>
-
-        <p><b>Country:</b> Uzbekistan</p>
-
-        <p><b>Region:</b> Fergana</p>
-
-        <p><b>Hobby:</b> Football ⚽️</p>
-
-        <p><b>Favorite Car:</b> BMW 🏁</p>
-
-        <p><b>Favorite:</b> Real Madrid 🤍, CR7</p>
-
-        <p><b>Languages:</b> English, Uzbek</p>
-
-        <p>
-            <b>Field:</b>
-            Information Systems and Technologies 💻
-        </p>
-
-        <p>
-            <b>Football Pulse Bot:</b>
-            <a
-                class="social"
-                href="https://t.me/Football_PulseBot"
-                target="_blank"
-                rel="noopener noreferrer">
-                Open Bot ⚽️
-            </a>
-        </p>
-
-    </div>
-
-    <br>
-
-    <button class="back" onclick="showPage('menu')">
-        ← Back
-    </button>
+    <p>
+        <b>Football Pulse Bot:</b>
+        <a
+            class="social"
+            href="https://t.me/Football_PulseBot"
+            target="_blank"
+            rel="noopener noreferrer">
+            Open Bot ⚽️
+        </a>
+    </p>
 
 </div>
 
+<br>
 
-<!-- CONTACT -->
-<div id="contact" class="page">
+<button class="back" onclick="showPage('menu')">
+    ← Back
+</button>
 
-    <h2>CONTACT 📞</h2>
+</div><!-- CONTACT --><div id="contact" class="page"><h2>CONTACT 📞</h2>
 
-    <div class="info">
+<div class="info">
 
-        <p><b>Email:</b></p>
+    <p><b>Email:</b></p>
 
-        <p>
-            <a
-                class="social"
-                href="mailto:akbarjoncoder07@gmail.com">
-                akbarjoncoder07@gmail.com
-            </a>
-        </p>
+    <p>
+        <a
+            class="social"
+            href="mailto:akbarjoncoder07@gmail.com">
+            akbarjoncoder07@gmail.com
+        </a>
+    </p>
 
-        <p><b>Instagram:</b></p>
+    <p><b>Instagram:</b></p>
 
-        <p>
-            1)
-            <a
-                class="social"
-                href="https://instagram.com/akbarjon_40770"
-                target="_blank"
-                rel="noopener noreferrer">
-                @akbarjon_40770
-            </a>
-        </p>
+    <p>
+        <a
+            class="social"
+            href="https://instagram.com/akbarjon_40770"
+            target="_blank"
+            rel="noopener noreferrer">
+            @akbarjon_40770
+        </a>
+    </p>
 
-        <p>
-            2)
-            <a
-                class="social"
-                href="https://instagram.com/uzb_40_770"
-                target="_blank"
-                rel="noopener noreferrer">
-                @uzb_40_770
-            </a>
-        </p>
+    <p>
+        <a
+            class="social"
+            href="https://instagram.com/uzb_40_770"
+            target="_blank"
+            rel="noopener noreferrer">
+            @uzb_40_770
+        </a>
+    </p>
 
-        <p>
-            <b>Telegram:</b>
-            <a
-                class="social"
-                href="https://t.me/uz_2212"
-                target="_blank"
-                rel="noopener noreferrer">
-                @uz_2212
-            </a>
-        </p>
+    <p>
+        <b>Telegram:</b>
+        <a
+            class="social"
+            href="https://t.me/uz_2212"
+            target="_blank"
+            rel="noopener noreferrer">
+            @uz_2212
+        </a>
+    </p>
 
-        <p>
-            <b>Football Pulse Bot:</b>
-            <a
-                class="social"
-                href="https://t.me/Football_PulseBot"
-                target="_blank"
-                rel="noopener noreferrer">
-                @Football_PulseBot ⚽️
-            </a>
-        </p>
+    <p>
+        <b>Football Pulse Bot:</b>
+        <a
+            class="social"
+            href="https://t.me/Football_PulseBot"
+            target="_blank"
+            rel="noopener noreferrer">
+            @Football_PulseBot ⚽️
+        </a>
+    </p>
 
-        <p>
-            <b>Website Created:</b> 20.08.2026
-        </p>
+    <p>
+        <b>Website Created:</b> 20.08.2026
+    </p>
 
-        <p>
-            <b>Author:</b> Akbarjon Khujamkulov
-        </p>
-
-    </div>
-
-    <br>
-
-    <button class="back" onclick="showPage('menu')">
-        ← Back
-    </button>
+    <p>
+        <b>Author:</b> Akbarjon Khujamkulov
+    </p>
 
 </div>
 
+<br>
 
-<script>
+<button class="back" onclick="showPage('menu')">
+    ← Back
+</button>
+
+</div><script>
 
 function showPage(pageName) {
 
@@ -358,7 +333,5 @@ function showPage(pageName) {
     });
 }
 
-</script>
-
-</body>
+</script></body>
 </html>
